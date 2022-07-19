@@ -1,8 +1,5 @@
 ![](https://indigomarxist.github.io/indigo.gif)
 
-**indigomarxist**\
-essays written from a marxist perspective
-
 > *projects i like:*
 * [dessalines/essays](https://github.com/dessalines/essays)
 * [marxist.space](https://marxist.space/)
